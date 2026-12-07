@@ -2,6 +2,7 @@
   "name": "Bruce Theme",
   "author": "Matt - Discord: icy.1",
   "url": "https://github.com/emericklaw/Bruce-Theme",
+  "boot_img": "Bruce.gif",
   "wifi": "WiFi.gif",
   "ble": "BLE.gif",
   "ethernet": "Ethernet.gif",
